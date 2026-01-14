@@ -20,7 +20,8 @@
     ],
     "paths": {
       "@/*": ["./*"]
-    }
+    },
+    "types": ["@clerk/nextjs"]   // ✅ Added comma above and Clerk types line here
   },
   "include": [
     "next-env.d.ts",

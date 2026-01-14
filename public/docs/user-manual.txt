@@ -1,0 +1,72 @@
+CRAFTLY AI - USER MANUAL & FEATURE DOCUMENTATION
+
+Welcome to Craftly AI! This document provides a comprehensive overview of all features available in our suite of creative tools.
+
+================================================================================
+1. WEBSITE BUILDER
+================================================================================
+The Website Builder allows you to generate and customize websites using AI.
+
+Features:
+- **AI-Powered Generation**: Describe your dream website, and our AI builds it in seconds.
+- **Modern Tech Stack**: Generates code using React, Tailwind CSS, and Lucide React icons.
+- **Responsive Design**: All generated websites are fully responsive and mobile-friendly.
+- **Interactive Preview**: See your website come to life in real-time as the code is generated.
+- **Code View**: Inspect and copy the generated code for use in your own projects.
+- **Theme Selection**: Choose from various aesthetic styles before generating.
+- **One-Click Deployment**: (Coming Soon) Deploy your site directly to the web.
+
+================================================================================
+2. AI IMAGE GENERATOR (IMAGE STUDIO)
+================================================================================
+Create stunning visuals from text or edit existing images with professional tools.
+
+Features:
+- **Text-to-Image**: Generate high-quality images from text prompts using advanced AI models.
+- **Prompt Builder**: Use the built-in prompt builder to refine your ideas with style presets.
+- **Voice Input**: Speak your prompt directly into the microphone.
+- **Magic Optimize**: Let AI enhance your simple prompt into a descriptive masterpiece.
+- **In-Browser Editing (Studio Mode)**:
+  - **Filters**: Apply presets like Cyberpunk, Watercolor, Anime, and more.
+  - **Adjustments**: Fine-tune brightness, contrast, saturation, blur, and noise.
+  - **Stickers**: Add and arrange emojis/stickers on your canvas.
+  - **Text Overlay**: Add custom text with color and size controls.
+  - **Frames**: Apply decorative frames like Neon, Polaroid, Gold, and Wood.
+- **Download & Share**: Save your creations to your library or download them locally.
+
+================================================================================
+3. VISION CRAFT (ADVANCED PHOTO EDITOR)
+================================================================================
+A professional-grade photo editor with AI capabilities.
+
+Features:
+- **Advanced Color Grading**: Precise control with HSL, Split Tone, and Curves tools.
+- **Filters & Effects**: Extensive library of effects including Glitch, Pixelate, and Halftone.
+- **Background Studio**: Tools to remove or replace backgrounds (AI-powered).
+- **Face Tools**: Retouch portraits with skin smoothing and facial feature adjustments.
+- **Healing Brush**: Remove unwanted objects from your photos.
+- **Transform & Crop**: Rotate, flip, perspective correct, and crop with aspect ratio presets.
+- **GIF & Video Export**: Turn your static edits into animated GIFs or videos.
+
+================================================================================
+4. MOTION CRAFT (VIDEO EDITOR)
+================================================================================
+Edit videos and add cinematic effects directly in the browser.
+
+Features:
+- **Timeline Editing**: Trim, cut, and arrange your video clips.
+- **Color Grading**: Cinematic color presets (Teal & Orange, Noir, Matrix) and manual controls.
+- **Special Effects**:
+  - **Particles**: Add rain, snow, or fireflies.
+  - **Social Filters**: Thermal, X-Ray, VHS, Glitch, and more.
+  - **Atmosphere**: Add fog, light leaks, and lens flares.
+- **Audio Tools**: Basic EQ and volume control.
+- **Green Screen (Chroma Key)**: Remove green/blue backgrounds from footage.
+- **Simulated AI Vision**: Effects like Tilt-Shift, Pixel Sorting, and ASCII Art.
+- **Webcam Support**: Record directly from your webcam.
+
+================================================================================
+SUPPORT & RESOURCES
+================================================================================
+For more information, tutorials, or support, please visit our website.
+Thank you for choosing Craftly AI!
